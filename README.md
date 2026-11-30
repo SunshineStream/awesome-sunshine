@@ -79,6 +79,7 @@
 ## 🧪 Testing
 - [LizardByte/Gamepad-Tester](https://app.lizardbyte.dev/gamepad-tester) - Official LizardByte gamepad tester.
 - [HardwareTester/GamepadTester](https://hardwaretester.com/gamepad) - This tool displays the current state of your gamepads, inputs, joysticks, and anything else that can be reported by the HTML5 Gamepad Api.
+- [ControllerTest](https://controllertest.com/) - Free browser-based gamepad tester with stick drift, trigger, vibration and polling rate tests. No install, runs locally, 6 languages.
 
 ## 📓 Guides
 - [LizardByte docs](https://docs.lizardbyte.dev/projects/sunshine) - Official documentation for Sunshine.
