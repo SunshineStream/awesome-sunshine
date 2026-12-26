@@ -38,6 +38,7 @@
 - [LG webOS TV](https://github.com/mariotaku/moonlight-tv) - Moonlight client for LG webOS TV.
 - [Samsung Tizen TV](https://github.com/brightcraft/moonlight-tizen) - Moonlight client for Samsung Tizen TV.
 - [TCL Google TV](https://github.com/pabragin/moonlight-tcl) - Moonlight client for TCL Google TVs on Android 14.
+- [Android, Android TV and Fire TV (Lunimbo)](https://github.com/elestopa/moonlight-android) - Fork of Moonlight, Artemis and Artemide for Android phones, Android TV, Google TV and Fire TV, tuned for MediaTek and TV decoders.
 
 ## 🔧 Tools
 - [Cloudy Pad](https://github.com/PierreBeucher/cloudypad) - Deploy Sunshine in the Cloud: Paperspace, AWS, Azure, Google Cloud, and more.
